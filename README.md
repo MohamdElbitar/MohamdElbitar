@@ -44,18 +44,16 @@
 
 ### Featured repositories
 
-<p align="center">
-  <a href="https://github.com/MohamdElbitar/eagle-microservice"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MohamdElbitar&repo=eagle-microservice&theme=github_dark&hide_border=true" alt="eagle-microservice"/></a>
-  <a href="https://github.com/MohamdElbitar/microservice-flights-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MohamdElbitar&repo=microservice-flights-project&theme=github_dark&hide_border=true" alt="microservice-flights-project"/></a>
-  <a href="https://github.com/MohamdElbitar/simple_Order_Management_API"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MohamdElbitar&repo=simple_Order_Management_API&theme=github_dark&hide_border=true" alt="simple_Order_Management_API"/></a>
-  <a href="https://github.com/MohamdElbitar/clinic-management"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MohamdElbitar&repo=clinic-management&theme=github_dark&hide_border=true" alt="clinic-management"/></a>
-</p>
+- [eagle-microservice](https://github.com/MohamdElbitar/eagle-microservice)
+- [microservice-flights-project](https://github.com/MohamdElbitar/microservice-flights-project)
+- [simple_Order_Management_API](https://github.com/MohamdElbitar/simple_Order_Management_API)
+- [clinic-management](https://github.com/MohamdElbitar/clinic-management)
 
 ### GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MohamdElbitar&show_icons=true&count_private=true&theme=github_dark&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamdElbitar&layout=compact&theme=github_dark&hide_border=true" alt="Top languages"/>
+  <img height="170" src="profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats"/>
+  <img height="170" src="profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=MohamdElbitar&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
